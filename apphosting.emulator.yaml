@@ -2,7 +2,7 @@
 # See https://firebase.google.com/docs/app-hosting/configure#cloud-run
 runConfig:
     minInstances: 0
-    maxInstances: 100
+    maxInstances: 20
     memoryMiB: 512
 
 # Environment variables and secrets.
